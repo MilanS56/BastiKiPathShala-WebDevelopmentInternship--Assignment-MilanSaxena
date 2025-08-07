@@ -1,26 +1,149 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+body {
+
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.navbar{
+  height: 100px;
+}
+.navoptions a{
+  transition: transform 0.2s ease;
+}
+.navoptions a:hover{
+  transform: scale(1.1);
+}
+.landingPage{
+  height: calc(100% - 100px);
+}
+.mySwiper{
+  width: 100%;
+  max-width: 45rem;
+  height: 70vh;
+  max-height: 70vh;
+  margin:0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mySwiper img{
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  display: block;
+}
+.donatebutton{
+  transition: transform 0.3s ease;
+}
+.donatebutton:hover{
+  transform: scale(1.1);
+}
+.picture1{
+  object-fit: contain;
+  background:white;
+}
+.aboutheading{
+  font-family:cursive;
+  font-weight: 900;
+  background-image: url('/aboutusbg.jpg');
+  background-size:cover;
+   background-color: transparent;
+  color: #fff;
+}
+.aboutcontent{
+  display: flex;
+  flex-direction: column;
+  padding: 5vh;
+  line-height:2rem;
+}
+@media (max-width:624px) {
+  .navoptions{
+    display: none;
+  }
+  .navbar{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #402A1D;
+    color: white;
+  }
+  .logo img{
+    height:3rem;
+  }
+  .bastikipathshala{
+    font-size: 1rem;
+    color: white;
+  }
+  
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@media (max-width:624px) {
+  .landingPage{
+    display: flex;
+    flex-direction: column;
+    background: white;
+    color: #402A1D;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+}
+@media (max-width:624px) {
+  .landingPage{
+    padding-left: 1vw;
+    padding-right: 1vw;
+
+  }
+  #mission p{
+    padding:5vw;
+  }
+  .mySwiper{
+    width: 100%;
+    max-width: 20rem;
+    height: 55vh;
+    max-height: 55vh;
+    margin:0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .landingPage {
+    flex-direction: column;
+    padding: 2rem 2vw;
+    gap: 2rem;
+  }
+  .navbar {
+    height: 80px;
+    padding-left: 2vw;
+    padding-right: 2vw;
+  }
+  .bastikipathshala {
+    font-size: 1.5rem;
+  }
+  .mySwiper {
+    max-width: 30rem;
+    height: 50vh;
+    max-height: 50vh;
+  }
+  .mySwiper img {
+    border-radius: 6px;
+  }
+  #mission p{
+    text-indent: 2%;
+
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@media (max-width:624px) {
+  .aboutheading h1{
+    font-size:6rem;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+  }
+  .aboutcontent{
+
+  }
+  
 }
